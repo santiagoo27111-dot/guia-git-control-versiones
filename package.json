@@ -1,0 +1,13 @@
+{
+  "name": "guia-git-control-versiones",
+  "version": "1.0.0",
+  "description": "Este proyecto se utiliza para aprender Git y control de versiones.",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
